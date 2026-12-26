@@ -13,6 +13,4 @@ python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Overview video
-
-The 20-second product introduction is available at [`media/GitPulse-overview.mp4`](media/GitPulse-overview.mp4).
+LinkedIn video exports and voiceover files are kept locally in `media/` and are intentionally excluded from Git.

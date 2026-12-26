@@ -7,3 +7,6 @@ __pycache__/
 .claude/
 .trae/
 skills-lock.json
+media/*.mp4
+media/*.mp3
+media/*.wav
